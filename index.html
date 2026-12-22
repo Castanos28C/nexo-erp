@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prototipo de gestión empresarial local para pequeñas empresas.">
+  <title>NEXO ERP</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <aside>
+    <h1>NEXO <span style="color:white">ERP</span></h1>
+    <small>Todo tu negocio, conectado.</small>
+    <nav id="nav" aria-label="Módulos"></nav>
+  </aside>
+  <main>
+    <header>
+      <label for="company" class="sr-only">Empresa activa</label>
+      <select id="company" onchange="switchCompany(this.value)"></select>
+      <div class="actions">
+        <span class="muted">Modo local · 0.1.0</span>
+        <button class="secondary" type="button" onclick="backup()">Exportar respaldo</button>
+      </div>
+    </header>
+    <div id="view"></div>
+  </main>
+  <dialog id="modal" aria-labelledby="mt">
+    <form id="form">
+      <h2 id="mt"></h2>
+      <div id="fields"></div>
+      <div class="toolbar">
+        <button type="submit">Guardar</button>
+        <button type="button" class="secondary" onclick="document.getElementById('modal').close()">Cancelar</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

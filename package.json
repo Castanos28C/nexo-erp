@@ -1,0 +1,13 @@
+{
+  "name": "nexo-erp-community",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first business management prototype for Dominican small businesses",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs",
+    "test:browser": "node --test tests/smoke.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
